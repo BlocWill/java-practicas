@@ -18,6 +18,6 @@ public class Persona {
     // Metodos
 
     public void diHola() {
-        System.out.println("Hola mi nombre es: " + nombre + " " + "y tengo: " + edad + " " + "años");
+        System.out.println("Hola mi nombre es: " + nombre + " " + "y tengo: " + edad + " " + "años" + " y soy un semidios");
     }
 }

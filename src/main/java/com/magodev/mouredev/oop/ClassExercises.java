@@ -1,5 +1,7 @@
 package com.magodev.mouredev.oop;
 
+import java.util.ArrayList;
+
 public class ClassExercises {
     public static void main(String[] args) {
 
@@ -51,6 +53,21 @@ public class ClassExercises {
 
         var worker3 = new Worker("Bartolomeo Noguera", 2500);
         worker3.showSalary();
+
+        // Varios objetos persona guardados en un ArrayList
+        ArrayList<Persona> people = new ArrayList<>();
+
+        var persona1 = new Persona("James Gosling", 71);
+        var persona2 = new Persona("Guido van Rossum", 70);
+        var persona3 = new Persona("Brendan Eich", 65);
+
+        people.add(persona1);
+        people.add(persona2);
+        people.add(persona3);
+
+        for(var person : people) {
+            person.diHola();
+        }
 
 
 
