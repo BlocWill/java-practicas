@@ -69,6 +69,13 @@ public class ClassExercises {
             person.diHola();
         }
 
+        // Clase Product con metodo que aplica descuento
+        var product1 = new Product("Monitor", 250);
+        var product2 = new Product("Teclado mecanico", 45);
+
+        product1.applyDiscount(20);
+        product2.applyDiscount(10);
+
 
 
     }
