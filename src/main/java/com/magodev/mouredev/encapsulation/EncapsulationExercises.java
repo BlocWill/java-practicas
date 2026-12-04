@@ -1,0 +1,12 @@
+package com.magodev.mouredev.encapsulation;
+
+public class EncapsulationExercises {
+    public static void main(String[] args) {
+
+        var person = new Person();
+        person.setName("Linus");
+        person.setAge(56);
+        System.out.println("Persona: " + person.getName() + ", edad: " + person.getAge());
+
+    }
+}
