@@ -8,5 +8,14 @@ public class EncapsulationExercises {
         person.setAge(56);
         System.out.println("Persona: " + person.getName() + ", edad: " + person.getAge());
 
+        //----------------------------------------------------------------------------------------------
+
+        var product = new Product();
+        product.setPrice(-78);
+        System.out.println(product.getPrice());
+
+        product.setPrice(739);
+        System.out.println(product.getPrice());
+
     }
 }
