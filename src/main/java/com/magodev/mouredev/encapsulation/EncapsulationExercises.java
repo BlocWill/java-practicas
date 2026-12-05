@@ -32,6 +32,13 @@ public class EncapsulationExercises {
         account.withdraw(-500);
         System.out.println(account.getBalance());
 
+        //--------------------------------------------------------------------------------------------------
+
+        var book = new Book("El arte de la programación");
+        System.out.println(book.getTitle());
+
+
+
 
     }
 }
