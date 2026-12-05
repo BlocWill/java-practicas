@@ -37,6 +37,21 @@ public class EncapsulationExercises {
         var book = new Book("El arte de la programación");
         System.out.println(book.getTitle());
 
+        //--------------------------------------------------------------------------------------------------
+
+        var temperature = new Temperature();
+        temperature.setCelsius(101);
+        System.out.println(temperature.getCelsius());
+
+        temperature.setCelsius(-101);
+        System.out.println(temperature.getCelsius());
+
+        temperature.setCelsius(38);
+        System.out.println(temperature.getCelsius());
+
+        temperature.setCelsius(-17.5);
+        System.out.println(temperature.getCelsius());
+
 
 
 
