@@ -17,5 +17,21 @@ public class EncapsulationExercises {
         product.setPrice(739);
         System.out.println(product.getPrice());
 
+        //------------------------------------------------------------------------------------------------
+
+        var account = new BankAccount();
+        account.deposit(500);
+        System.out.println(account.getBalance());
+
+        account.withdraw(800);
+        System.out.println(account.getBalance());
+
+        account.withdraw(182);
+        System.out.println(account.getBalance());
+
+        account.withdraw(-500);
+        System.out.println(account.getBalance());
+
+
     }
 }
