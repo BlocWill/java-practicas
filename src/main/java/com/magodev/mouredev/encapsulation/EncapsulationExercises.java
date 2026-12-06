@@ -85,6 +85,18 @@ public class EncapsulationExercises {
         rectangle.setHeight(-3);
         System.out.println(rectangle.calculateArea());
 
+        //------------------------------------------------------------------------------------------------------
+
+        var student = new Student();
+        student.setGrade(59);
+        System.out.println(student.isPassed());
+
+        student.setGrade(60);
+        System.out.println(student.isPassed());
+
+        student.setGrade(89);
+        System.out.println(student.isPassed());
+
 
 
     }
