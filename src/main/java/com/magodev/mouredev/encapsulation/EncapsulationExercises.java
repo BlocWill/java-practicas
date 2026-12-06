@@ -74,6 +74,17 @@ public class EncapsulationExercises {
         employee.raiseSalary(-5);
         System.out.println(employee.getSalary());
 
+        //------------------------------------------------------------------------------------------------------
+
+        var rectangle = new Rectangle();
+        rectangle.setWidth(5);
+        rectangle.setHeight(4);
+        System.out.println(rectangle.calculateArea());
+
+        rectangle.setWidth(0);
+        rectangle.setHeight(-3);
+        System.out.println(rectangle.calculateArea());
+
 
 
     }
