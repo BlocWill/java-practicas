@@ -97,6 +97,19 @@ public class EncapsulationExercises {
         student.setGrade(89);
         System.out.println(student.isPassed());
 
+        //-----------------------------------------------------------------------------------------------------
+
+        var car = new Car();
+        car.accelerate(50);
+        System.out.println(car.getSpeed());
+        car.accelerate(90);
+        System.out.println(car.getSpeed());
+
+        car.brake(40);
+        System.out.println(car.getSpeed());
+        car.brake(80);
+        System.out.println(car.getSpeed());
+
 
 
     }
