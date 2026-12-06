@@ -65,5 +65,16 @@ public class EncapsulationExercises {
         System.out.println(user.checkPassword("2468"));
         System.out.println(user.checkPassword("clave2468"));
 
+        //------------------------------------------------------------------------------------------------------
+
+        var employee = new Employee(1000);
+        employee.raiseSalary(15);
+        System.out.println(employee.getSalary());
+
+        employee.raiseSalary(-5);
+        System.out.println(employee.getSalary());
+
+
+
     }
 }
