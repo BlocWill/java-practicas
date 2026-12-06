@@ -52,8 +52,18 @@ public class EncapsulationExercises {
         temperature.setCelsius(-17.5);
         System.out.println(temperature.getCelsius());
 
+        //-----------------------------------------------------------------------------------------------------
 
+        var user = new User();
+        user.setUsername("magodev");
+        System.out.println(user.getUsername());
+        user.setUsername(" ");
+        System.out.println(user.getUsername());
 
+        user.setPassword("clave2468");
+        user.setPassword("1234");
+        System.out.println(user.checkPassword("2468"));
+        System.out.println(user.checkPassword("clave2468"));
 
     }
 }
