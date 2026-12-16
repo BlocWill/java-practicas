@@ -46,5 +46,13 @@ public class InheritanceExercises {
         //----------------------------------------------------------------------------------------------------
         // Creación de un nuevo Phone
         var phone = new Phone();
+
+        //---------------------------------------------------------------------------------------------------
+        // Creación de un nuevo SavingsAccount
+        var savingsAccount = new SavingsAccount(2000, 10);
+        savingsAccount.deposit(800);
+        savingsAccount.withdraw(200);
+        savingsAccount.addInterest();
+        System.out.println("Saldo final en cuenta de ahorros: " + savingsAccount.getBalance());
     }
 }
