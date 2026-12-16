@@ -36,6 +36,11 @@ public class InheritanceExercises {
         Shape rectangle = new Rectangle(4.0, 6.0);
 
         System.out.println("El area del circulo es: " + circle.calculateArea());
-        System.out.println("El area del rectangulo es: " + rectangle.calculateArea());
+        System.out.println("El area del rectángulo es: " + rectangle.calculateArea());
+
+        //----------------------------------------------------------------------------------------------------
+        // Creación de un nuevo Eagle
+        var eagle = new Eagle();
+        eagle.fly();
     }
 }
