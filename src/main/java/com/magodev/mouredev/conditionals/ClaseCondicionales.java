@@ -8,7 +8,7 @@ public class ClaseCondicionales {
         if(age > 18) {
             System.out.println("el usuario es mayor de edad");
         } else if (age == 18) {
-            System.out.println("Este pajero tiene 18 recien cumplidos");
+            System.out.println("Este pajero tiene 18 recién cumplidos");
         } else {
             System.out.println("pajero menor");
         }
@@ -24,7 +24,7 @@ public class ClaseCondicionales {
                 System.out.println("Martes de medio dia");
                 break;
             case 3:
-                System.out.println("Miercoles de cerveza");
+                System.out.println("Miércoles de cerveza");
                 break;
             case 4:
                 System.out.println("Jueves de parque");
@@ -33,7 +33,7 @@ public class ClaseCondicionales {
                 System.out.println("Viernes vamos a ver");
                 break;
             case 6:
-                System.out.println("Sabado vamos a tomar");
+                System.out.println("Sábado vamos a tomar");
                 break;
             case 7:
                 System.out.println("Domingo no jodas");
