@@ -29,5 +29,13 @@ public class InheritanceExercises {
 
         employee.showInfo();
         manager.showInfo();
+
+        //-----------------------------------------------------------------------------------------------------
+        // Creación de un nuevo Circle y Rectangle (clase abstracta)
+        Shape circle = new Circle(6.0);
+        Shape rectangle = new Rectangle(4.0, 6.0);
+
+        System.out.println("El area del circulo es: " + circle.calculateArea());
+        System.out.println("El area del rectangulo es: " + rectangle.calculateArea());
     }
 }
