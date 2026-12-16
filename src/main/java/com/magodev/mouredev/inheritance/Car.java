@@ -11,4 +11,8 @@ public class Car extends Vehicle {
         System.out.println("beep beep!");
     }
 
+    @Override
+    public void describe() {
+        System.out.println("Soy un Subaru ideal para carreteras en mal estado");
+    }
 }

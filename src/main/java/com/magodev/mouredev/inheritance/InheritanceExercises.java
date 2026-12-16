@@ -54,5 +54,15 @@ public class InheritanceExercises {
         savingsAccount.withdraw(200);
         savingsAccount.addInterest();
         System.out.println("Saldo final en cuenta de ahorros: " + savingsAccount.getBalance());
+
+        //--------------------------------------------------------------------------------------------------
+        // Creación de distintos vehículos con describe() sobrescrito
+        Vehicle carVehicle = new Car();
+        Vehicle bikeVehicle = new Bike();
+        Vehicle truckVehicle = new Truck();
+
+        carVehicle.describe();
+        bikeVehicle.describe();
+        truckVehicle.describe();
     }
 }
