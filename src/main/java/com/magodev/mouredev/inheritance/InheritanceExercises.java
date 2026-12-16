@@ -42,5 +42,9 @@ public class InheritanceExercises {
         // Creación de un nuevo Eagle
         var eagle = new Eagle();
         eagle.fly();
+
+        //----------------------------------------------------------------------------------------------------
+        // Creación de un nuevo Phone
+        var phone = new Phone();
     }
 }
