@@ -1,0 +1,11 @@
+// Crear una clase Animal con el método makeSound().
+// Hacer que Dog diga "Woof" y que Cat diga "Meow" sobreescribiendo ese metodo.
+
+package com.magodev.mouredev.inheritance;
+
+public class Animal {
+
+    public void makeSound() {
+        System.out.println("El animal hace un sonido");
+    }
+}

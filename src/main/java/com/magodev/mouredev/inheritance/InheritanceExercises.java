@@ -15,6 +15,11 @@ public class InheritanceExercises {
         student.study();
 
         //---------------------------------------------------------------------------------------------------
+        // Creación de un nuevo Dog y Cat
+        var dog = new Dog();
+        var cat = new Cat();
 
+        dog.makeSound();
+        cat.makeSound();
     }
 }
