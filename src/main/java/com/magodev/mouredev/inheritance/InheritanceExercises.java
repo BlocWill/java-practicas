@@ -1,5 +1,8 @@
 package com.magodev.mouredev.inheritance;
 
+import java.util.ArrayList;
+import java.util.List;
+
 public class InheritanceExercises {
     public static void main(String[] args) {
 
@@ -64,5 +67,16 @@ public class InheritanceExercises {
         carVehicle.describe();
         bikeVehicle.describe();
         truckVehicle.describe();
+
+        //--------------------------------------------------------------------------------------------------
+        // Creación de ArrayList<animal> con Dog, Car y Bird.
+        List<Animal> animals = new ArrayList<>();
+        animals.add(new Dog());
+        animals.add(new Cat());
+        animals.add(new Bird());
+
+        for(Animal animal: animals) {
+            animal.makeSound();
+        }
     }
 }

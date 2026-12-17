@@ -3,7 +3,13 @@
 
 package com.magodev.mouredev.inheritance;
 
-public class Bird {
+public class Bird extends Animal{
+
+    @Override
+    public void makeSound() {
+        System.out.println("Pio Pio");
+    }
+
     public void fly() {
         System.out.println("El ave esta volando");
     }
