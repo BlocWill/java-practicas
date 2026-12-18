@@ -41,6 +41,17 @@ public class PolymorphismExercises {
         greeter.greet("Naza");
 
         //-----------------------------------------------------------------------------------------------------
+        //Polimorfismo con ArrayList<Vehicle>
+        List<Vehicle> vehicles = new ArrayList<>();
+        vehicles.add(new Car());
+        vehicles.add(new Bike());
+        vehicles.add(new Truck());
+
+        for (Vehicle vehicle : vehicles)
+            vehicle.start();
+
+        //------------------------------------------------------------------------------------------------------
+        //
     }
 
 
