@@ -16,5 +16,17 @@ public class PolymorphismExercises {
             animal.makeSound();
         }
 
+        //_____________________________________________________________________________________________________
+        //Lista de Shape
+        List<Shape> shapes = new ArrayList<>();
+        shapes.add(new Circle(5.0));
+        shapes.add(new Rectangle(4.5, 2.5));
+        shapes.add(new Circle(2.5));
+
+        for (Shape shape : shapes) {
+            System.out.println("Area: " + shape.calculateArea());
+        }
+
     }
+
 }
