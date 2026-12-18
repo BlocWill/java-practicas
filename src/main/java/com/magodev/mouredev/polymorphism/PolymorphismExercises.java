@@ -34,6 +34,14 @@ public class PolymorphismExercises {
         printer.print("Hola java desde Printer");
         printer.print(4.5);
 
+        //------------------------------------------------------------------------------------------------------
+        //Sobrecarga de métodos en Greeter
+        Greeter greeter = new Greeter();
+        greeter.greet();
+        greeter.greet("Naza");
+
+        //-----------------------------------------------------------------------------------------------------
     }
+
 
 }
