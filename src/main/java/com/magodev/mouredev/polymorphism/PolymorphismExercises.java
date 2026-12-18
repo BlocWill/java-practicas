@@ -27,6 +27,13 @@ public class PolymorphismExercises {
             System.out.println("Area: " + shape.calculateArea());
         }
 
+        //-------------------------------------------------------------------------------------------------------
+        //Sobrecarga de métodos en Printer
+        Printer printer = new Printer();
+        printer.print(9);
+        printer.print("Hola java desde Printer");
+        printer.print(4.5);
+
     }
 
 }
