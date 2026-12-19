@@ -65,6 +65,13 @@ public class PolymorphismExercises {
         showAnimalType(new Dog());
         showAnimalType(new Horse());
 
+        //-------------------------------------------------------------------------------------------------------
+        //Sobrecarga de metodos con retorno en Converter
+        Converter converter = new Converter();
+        System.out.println(converter.convert(500));
+        System.out.println(converter.convert(45.59));
+        System.out.println(converter.convert("la gente es alérgica al cambio"));
+
     }
     private static void sendNotification(Notification n) {
         n.send();
