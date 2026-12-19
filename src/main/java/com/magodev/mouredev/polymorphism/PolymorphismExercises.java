@@ -58,10 +58,24 @@ public class PolymorphismExercises {
         sendNotification(email);
         sendNotification(sms);
         sendNotification(new Notification());
+
+        //_________________________________________________________________________________________________________
+        //Polimorfismo con getType() y showAnimalType()
+        showAnimalType(new Cat());
+        showAnimalType(new Dog());
+        showAnimalType(new Horse());
+
     }
     private static void sendNotification(Notification n) {
         n.send();
     }
+
+    private static void showAnimalType(Animal animal) {
+        System.out.println("Tipo de animal: " + animal.getType());
+    }
+
+
+
 
 
 }

@@ -10,4 +10,9 @@ public class Cat extends Animal{
     public void makeSound() {
         System.out.println("Miauu");
     }
+
+    @Override
+    public String getType() {
+        return "Gato";
+    }
 }
