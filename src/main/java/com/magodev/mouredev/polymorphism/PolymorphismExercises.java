@@ -51,7 +51,16 @@ public class PolymorphismExercises {
             vehicle.start();
 
         //------------------------------------------------------------------------------------------------------
-        //
+        //Polimorfismo como parámetros de métodos
+        Notification email = new EmailNotification();
+        Notification sms = new SMSNotification();
+
+        sendNotification(email);
+        sendNotification(sms);
+        sendNotification(new Notification());
+    }
+    private static void sendNotification(Notification n) {
+        n.send();
     }
 
 
