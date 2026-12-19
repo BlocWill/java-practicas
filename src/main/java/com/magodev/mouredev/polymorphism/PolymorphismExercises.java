@@ -83,6 +83,17 @@ public class PolymorphismExercises {
             System.out.printf("%s -> Precio final: %.2f%n", product.getName(), product.getPrice());
         }
 
+        //------------------------------------------------------------------------------------------------------
+        //Polimorfismo con Array de Character
+        Character[] characters = {
+                new Warrior(),
+                new Mage(),
+                new Archer()
+        };
+        for(Character character : characters) {
+            character.attack();
+        }
+
     }
     private static void sendNotification(Notification n) {
         n.send();
