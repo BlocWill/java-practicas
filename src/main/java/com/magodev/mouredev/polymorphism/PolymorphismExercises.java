@@ -72,6 +72,17 @@ public class PolymorphismExercises {
         System.out.println(converter.convert(45.59));
         System.out.println(converter.convert("la gente es alérgica al cambio"));
 
+        //-------------------------------------------------------------------------------------------------------
+        //Polimorfismo con descuento en List<Product>
+        List<Product> products = new ArrayList<>();
+        products.add(new Book("El programador pracmatico", 93));
+        products.add(new Electronic("Teclado mecánico", 45));
+        products.add(new Product("Monopatín eléctrico", 450));
+
+        for (Product product : products) {
+            System.out.printf("%s -> Precio final: %.2f%n", product.getName(), product.getPrice());
+        }
+
     }
     private static void sendNotification(Notification n) {
         n.send();
